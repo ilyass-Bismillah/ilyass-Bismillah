@@ -1,21 +1,25 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:121214,60:27272a,100:f59e0b&height=180&section=header&text=Ilyass%20Bismillah&fontSize=50&fontColor=ffffff&fontAlignY=34&desc=Frontend%20and%20Web%20Developer&descAlignY=54&descSize=16" alt="Ilyass Bismillah — Frontend and Web Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0b0f,55:3a2f8f,100:9296ff&height=180&section=header&text=Ilyass%20Bismillah&fontSize=50&fontColor=ffffff&fontAlignY=34&desc=Frontend%20and%20Web%20Developer&descAlignY=54&descSize=16" alt="Ilyass Bismillah — Frontend and Web Developer" width="100%" />
 
 <a href="https://ilyassbismillah.com/">
-  <img src="https://img.shields.io/badge/Portfolio-ilyass-bismillah.com-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-ilyassbismillah.com-594ae2?style=for-the-badge&labelColor=14151c&logo=googlechrome&logoColor=9296ff" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/ilyass-bismillah/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-2c2d3a?style=for-the-badge&labelColor=14151c" alt="LinkedIn" />
 </a>
 <a href="mailto:ilyassbis@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Say%20hello-2c2d3a?style=for-the-badge&labelColor=14151c&logo=gmail&logoColor=9296ff" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Agadir-Morocco-2ea44f?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Agadir, Morocco" />
+<img src="https://img.shields.io/badge/Agadir-Morocco-2c2d3a?style=for-the-badge&labelColor=14151c&logo=googlemaps&logoColor=9296ff" alt="Agadir, Morocco" />
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=F59E0B&center=true&vCenter=true&width=620&lines=Next.js+15+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Data+pipelines%2C+dashboards+and+dynamic+calculators;Shipped+end-to-end+production+platforms;Open+to+freelance%2C+contract+and+full-time" alt="What I do" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=9296FF&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=594AE2&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" />
+  <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=594AE2&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" alt="What I do" />
+</picture>
 
 </div>
 
@@ -27,7 +31,7 @@
 const ilyass = {
   role:      "Frontend & web Developer",
   based_in:  "Agadir, Morocco",
-  focus:     ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS", "WordPress"],
+  focus:     ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Supabase", "WordPress"],
   domains:   ["ad & influencer analytics", "e-learning", "nonprofit", "public sector"],
   owns:      "data architecture → state logic → responsive UI → edge deployment",
   speaks:    ["English", "Arabic"],
@@ -35,92 +39,142 @@ const ilyass = {
 } as const;
 ```
 
-Frontend & Web Developer focused on shipping resilient, high-speed production systems — not just interfaces. I build custom dynamic estimation calculators, interactive operational dashboards, and high-converting marketing hubs end to end, with sub-200ms response targets and zero layout shift.
+I got into web development in 2024 and have been building ever since. I make websites, online stores and business tools, from the first design to launch.
+
+## `~/stack`
+
+| Area | Tools |
+|:--|:--|
+| **Frontend** | Next.js · React · TypeScript · JavaScript · Redux Toolkit |
+| **Interface** | Tailwind CSS · shadcn/ui · Radix UI · Base UI · Motion |
+| **Backend** | Node.js · Express · Supabase · PostgreSQL · MongoDB · Prisma |
+| **CMS** | WordPress · Sanity |
+| **Delivery** | Git · GitHub · Vercel |
 
 ## `~/experience`
 
-| | Role | Where | When |
-|:--|:--|:--|:--|
-| 📊 | **Web Developer** | Digest Media · *Contract* | `May 2026 — Sep 2026` |
-| 🧱 | **Web Developer** | Cerdjio Clôtures · *Freelance* | `Apr 2026 — May 2026` |
-| 🚚 | **Web Developer** | Cerdjio Déménagement · *Freelance* | `Mar 2025 — May 2025` |
+| Role | Where | When |
+|:--|:--|:--|
+| **Web Developer** | Freelance | `2024 — Present` |
+| **Web Developer** | Digest Media · *Internship* | `May 2026 — Sep 2026` |
 
-<br/>
+**Freelance:** 15+ websites built, from the first design to going live.
 
-<details>
-<summary><b>Expand the details →</b></summary>
-
-<br/>
-
-### 📊 Digest Media — Web Developer
-> Engineered high-performance frontend interfaces and interactive brand showcases with Next.js 15, React 19, and Tailwind CSS. Optimized Core Web Vitals to achieve sub-200ms page transitions, responsive layout fidelity, and seamless user interaction flows.
->
-> `Next.js 15` `React 19` `TypeScript` `Tailwind CSS` `Framer Motion`
-
-### 🧱 Cerdjio Clôtures — Web Developer
-> Designed an e-commerce quoting catalog with custom dynamic calculation logic estimating panel counts, heights, and post spacing in real time.
->
-> `WordPress` `Cost Calculator Builder` `Elementor Pro` `Contact Form 7` `SEO`
-
-### 🚚 Cerdjio Déménagement — Web Developer
-> Built a complete relocation service portal featuring interactive quoting funnels, customized email authentication pipelines (WP Mail SMTP), and SEO-optimized structures.
->
-> `WordPress` `Elementor Pro` `Contact Form 7` `SEO`
-
-</details>
-
-<br/>
+**Digest Media (internship):** worked on the agency's website, with service pages for each ad platform, an MDX blog and a contact form protected by Cloudflare Turnstile.
 
 ## `~/projects`
 
 <table>
 <tr>
-<td valign="top" width="50%">
+<td valign="top" colspan="2">
 
-### 🚀 [Digest Media](https://digest-media.ma/)
-`Agency Hub` · **2026**
+### 🧩 [Tylias](https://tylias.com)
+`Software studio` · **2026**
 
-Enterprise marketing platform featuring edge-rendered showcases, sub-180ms TTFB, responsive layout fidelity, and seamless customer intake flows.
+The studio I run with my brother. We build websites, mobile apps and business software. The site runs in French, English and Arabic, and includes free tools like VAT, salary and loan calculators. Tylias CRM and Tylias Compta are our two products, and you can try both live.
 
-* [digest-media.ma](https://digest-media.ma/)
+`Next.js 16` `TypeScript` `Tailwind CSS` `shadcn/ui` `Motion` `Resend`
 
-</td>
-<td valign="top" width="50%">
-
-### 🌐 [Vortex 3D Tours](https://vertual-tours.vercel.app/)
-`Spatial Web` · **2026**
-
-Interactive 3D virtual tour showcase engine designed for hospitality and real estate, delivering 60 FPS transitions and hardware-accelerated walkthroughs.
-
-* [vertual-tours.vercel.app](https://vertual-tours.vercel.app/)
-* [GitHub Repository](https://github.com/Bismillah-Ilyass/vertual-tours)
+[tylias.com](https://tylias.com) · [CRM](https://crm.tylias.com) · [Compta](https://caisse.tylias.com)
 
 </td>
 </tr>
 <tr>
 <td valign="top" width="50%">
 
-### 🚚 [Cerdjio Move](https://cerdjio-move.vercel.app/)
-`Logistics Platform` · **2026**
+### 🎧 [Halfwave](https://halfwave-two.vercel.app)
+`Online store` · **2026**
 
-Relocation booking engine with automated volume estimators, dynamic cost breakdowns, and instant verification funnels.
+Electronics store where shoppers pick a country and the currency, delivery and plug type follow. Product comparison, four-step checkout, order tracking and an admin area. Demo store, fictional brand.
 
-* [cerdjio-move.vercel.app](https://cerdjio-move.vercel.app/)
-* [GitHub Repository](https://github.com/Bismillah-Ilyass/cerdjio-move)
+`Next.js 16` `TypeScript` `Zod` `Motion`
+
+[Live site](https://halfwave-two.vercel.app) · [Source code](https://github.com/ilyass-Bismillah/halfwave)
 
 </td>
 <td valign="top" width="50%">
 
-### 🧱 [Cerdjio Clôtures](https://clotures.cerdjio.com/)
-`E-Commerce & Estimator` · **2026**
+### 📈 [Tylias CRM](https://crm.tylias.com)
+`Business app` · **2026**
 
-Industrial fence storefront with dynamic quote calculators based on height options and length parameters, streamlining lead acquisition.
+Pipeline, contacts, quotes with PDF, tasks and sales reports in one place. The live demo needs no login and runs in French, English and Arabic.
 
-* [clotures.cerdjio.com](https://clotures.cerdjio.com/)
+`Next.js 16` `TypeScript` `shadcn/ui` `Base UI`
+
+[Live site](https://crm.tylias.com)
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### 🧾 [Tylias Compta](https://caisse.tylias.com)
+`Business app` · **2026**
+
+Cash register, invoices and VAT for Moroccan businesses. Photograph a receipt and the amounts are read automatically.
+
+`Next.js 16` `TypeScript` `Tesseract.js`
+
+[Live site](https://caisse.tylias.com)
+
+</td>
+<td valign="top" width="50%">
+
+### 🚀 [Digest Media](https://digest-media.ma)
+`Agency website` · **2026**
+
+Website for a digital advertising agency: service pages, a blog the team updates themselves and a protected contact form.
+
+`Next.js 16` `MDX` `Resend` `Turnstile`
+
+[Live site](https://digest-media.ma)
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### 🌐 [Vortex 3D Tours](https://virtual-tours-mauve.vercel.app)
+`Real estate` · **2026**
+
+Showcase for 360° and 3D virtual tours, so buyers can walk through a property from their phone or computer.
+
+`Next.js 16` `TypeScript` `Framer Motion`
+
+[Live site](https://virtual-tours-mauve.vercel.app)
+
+</td>
+<td valign="top" width="50%">
+
+### 🧵 [Maison d'Agadir](https://tailor-coral-five.vercel.app)
+`Catalogue` · **2026**
+
+Bilingual French and Arabic catalogue for a tailoring workshop, with full right-to-left support. Customers order on WhatsApp.
+
+`Next.js 16` `TypeScript` `Radix UI`
+
+[Live site](https://tailor-coral-five.vercel.app)
 
 </td>
 </tr>
 </table>
+
+<details>
+<summary><b>More projects →</b></summary>
+
+<br/>
+
+| Project | What it is | Built with | Links |
+|:--|:--|:--|:--|
+| **Digest Media Studio** | Web design agency website | Next.js, Base UI, Lenis | [Live](https://digest-media-dev.vercel.app) |
+| **StoreMern** | Full-stack store with accounts, orders, PayPal and an admin area | MongoDB, Express, React, Redux Toolkit | [Code](https://github.com/ilyass-Bismillah/StoreMern) |
+| **Life Journey** | App for writing, sharing and saving stories | Next.js, Clerk, Prisma, MongoDB | [Live](https://life-journey-eta.vercel.app) · [Code](https://github.com/ilyass-Bismillah/LifeJourney) |
+| **Synthetix AI** | Sales page for a software product | React, Vite, Tailwind CSS | [Live](https://ai-startup-alpha-ashy.vercel.app) · [Code](https://github.com/ilyass-Bismillah/Ai-Startup) |
+| **Royal Wedding Invitation** | Digital wedding invitation in Arabic | React, Framer Motion | [Live](https://invitation-one-virid.vercel.app) · [Code](https://github.com/ilyass-Bismillah/invitation) |
+| **IcyTales** | Website for an ice-cream brand | React, Vite, Swiper | [Live](https://ilyass-bismillah.github.io/IcyTales/) · [Code](https://github.com/ilyass-Bismillah/IcyTales) |
+| **Modern Shop** | Online clothing store | React, Vite, React Router | [Live](https://ilyass-bismillah.github.io/Shop/) · [Code](https://github.com/ilyass-Bismillah/Shop) |
+
+</details>
 
 <br/>
 
@@ -129,17 +183,13 @@ Industrial fence storefront with dynamic quote calculators based on height optio
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=tokyonight&icon_color=F59E0B&title_color=F59E0B&text_color=E4E4E7&bg_color=09090b" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=default&icon_color=D97706&title_color=D97706&text_color=27272a&bg_color=ffffff" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=tokyonight&icon_color=9296FF&title_color=9296FF&text_color=F4F4F7&bg_color=0a0b0f" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=default&icon_color=594AE2&title_color=594AE2&text_color=27272a&bg_color=ffffff" />
   <img src="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true" alt="GitHub stats" height="160" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=tokyonight&title_color=F59E0B&text_color=E4E4E7&bg_color=09090b" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=D97706&text_color=27272a&bg_color=ffffff" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=D97706&text_color=27272a&bg_color=ffffff" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=D97706&text_color=27272a&bg_color=ffffff" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=D97706&text_color=27272a&bg_color=ffffff" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=D97706&text_color=27272a&bg_color=ffffff" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=tokyonight&title_color=9296FF&text_color=F4F4F7&bg_color=0a0b0f" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=594AE2&text_color=27272a&bg_color=ffffff" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true" alt="Top languages" height="160" />
 </picture>
 
@@ -156,17 +206,17 @@ I'm open to **full-time, contract and fractional** work.
 <br/>
 
 <a href="mailto:ilyassbis@gmail.com">
-  <img src="https://img.shields.io/badge/ilyassbis@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-ilyassbis@gmail.com-2c2d3a?style=for-the-badge&labelColor=14151c&logo=gmail&logoColor=9296ff" alt="Email" />
 </a>
 <a href="https://www.linkedin.com/in/ilyass-bismillah/">
-  <img src="https://img.shields.io/badge/in%2Filyass--bismillah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-ilyass--bismillah-2c2d3a?style=for-the-badge&labelColor=14151c" alt="LinkedIn" />
 </a>
 <a href="https://ilyassbismillah.com/">
-  <img src="https://img.shields.io/badge/Portfolio-digest--media.ma-1a1a1a?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-ilyassbismillah.com-594ae2?style=for-the-badge&labelColor=14151c&logo=googlechrome&logoColor=9296ff" alt="Portfolio" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4b4b4b,100:1a1a1a&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9296ff,45:3a2f8f,100:0a0b0f&height=120&section=footer" alt="Footer" width="100%" />
 
 </div>
