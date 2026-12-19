@@ -1,24 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0b0f,55:3a2f8f,100:9296ff&height=180&section=header&text=Ilyass%20Bismillah&fontSize=50&fontColor=ffffff&fontAlignY=34&desc=Frontend%20and%20Web%20Developer&descAlignY=54&descSize=16" alt="Ilyass Bismillah — Frontend and Web Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:08090b,60:24272e,100:ff5c21&height=180&section=header&text=Ilyass%20Bismillah&fontSize=50&fontColor=eceef2&fontAlignY=34&desc=Frontend%20and%20Web%20Developer&descAlignY=54&descSize=16" alt="Ilyass Bismillah — Frontend and Web Developer" width="100%" />
 
 <a href="https://ilyassbismillah.com/">
-  <img src="https://img.shields.io/badge/Portfolio-ilyassbismillah.com-594ae2?style=for-the-badge&labelColor=14151c&logo=googlechrome&logoColor=9296ff" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-ilyassbismillah.com-de430d?style=for-the-badge&labelColor=08090b&logo=googlechrome&logoColor=ff5c21" alt="Portfolio" />
 </a>
 <a href="https://www.linkedin.com/in/ilyass-bismillah/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-2c2d3a?style=for-the-badge&labelColor=14151c" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-24272e?style=for-the-badge&labelColor=08090b" alt="LinkedIn" />
 </a>
 <a href="mailto:ilyassbis@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20hello-2c2d3a?style=for-the-badge&labelColor=14151c&logo=gmail&logoColor=9296ff" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Say%20hello-24272e?style=for-the-badge&labelColor=08090b&logo=gmail&logoColor=ff5c21" alt="Email" />
 </a>
-<img src="https://img.shields.io/badge/Agadir-Morocco-2c2d3a?style=for-the-badge&labelColor=14151c&logo=googlemaps&logoColor=9296ff" alt="Agadir, Morocco" />
+<img src="https://img.shields.io/badge/Agadir-Morocco-24272e?style=for-the-badge&labelColor=08090b&logo=googlemaps&logoColor=ff5c21" alt="Agadir, Morocco" />
 
 <br/><br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=9296FF&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=594AE2&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" />
-  <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=594AE2&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" alt="What I do" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=FF5C21&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=DE430D&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" />
+  <img src="https://readme-typing-svg.demolab.com?font=Geist+Mono&weight=600&size=20&pause=1200&color=DE430D&center=true&vCenter=true&width=620&lines=Next.js+16+%C2%B7+React+19+%C2%B7+TypeScript+%C2%B7+Tailwind;Websites%2C+online+stores+and+business+tools;From+first+design+to+launch;Open+to+freelance%2C+contract+and+full-time" alt="What I do" />
 </picture>
 
 </div>
@@ -183,13 +183,13 @@ Bilingual French and Arabic catalogue for a tailoring workshop, with full right-
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=tokyonight&icon_color=9296FF&title_color=9296FF&text_color=F4F4F7&bg_color=0a0b0f" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=default&icon_color=594AE2&title_color=594AE2&text_color=27272a&bg_color=ffffff" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=tokyonight&icon_color=FF5C21&title_color=FF5C21&text_color=ECEEF2&bg_color=08090b" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true&theme=default&icon_color=DE430D&title_color=DE430D&text_color=14161b&bg_color=ffffff" />
   <img src="https://github-readme-stats.vercel.app/api?username=ilyass-Bismillah&show_icons=true&hide_border=true" alt="GitHub stats" height="160" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=tokyonight&title_color=9296FF&text_color=F4F4F7&bg_color=0a0b0f" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=594AE2&text_color=27272a&bg_color=ffffff" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=tokyonight&title_color=FF5C21&text_color=ECEEF2&bg_color=08090b" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true&theme=default&title_color=DE430D&text_color=14161b&bg_color=ffffff" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ilyass-Bismillah&layout=compact&hide_border=true" alt="Top languages" height="160" />
 </picture>
 
@@ -206,17 +206,17 @@ I'm open to **full-time, contract and fractional** work.
 <br/>
 
 <a href="mailto:ilyassbis@gmail.com">
-  <img src="https://img.shields.io/badge/Email-ilyassbis@gmail.com-2c2d3a?style=for-the-badge&labelColor=14151c&logo=gmail&logoColor=9296ff" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-ilyassbis@gmail.com-24272e?style=for-the-badge&labelColor=08090b&logo=gmail&logoColor=ff5c21" alt="Email" />
 </a>
 <a href="https://www.linkedin.com/in/ilyass-bismillah/">
-  <img src="https://img.shields.io/badge/LinkedIn-ilyass--bismillah-2c2d3a?style=for-the-badge&labelColor=14151c" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-ilyass--bismillah-24272e?style=for-the-badge&labelColor=08090b" alt="LinkedIn" />
 </a>
 <a href="https://ilyassbismillah.com/">
-  <img src="https://img.shields.io/badge/Portfolio-ilyassbismillah.com-594ae2?style=for-the-badge&labelColor=14151c&logo=googlechrome&logoColor=9296ff" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-ilyassbismillah.com-de430d?style=for-the-badge&labelColor=08090b&logo=googlechrome&logoColor=ff5c21" alt="Portfolio" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9296ff,45:3a2f8f,100:0a0b0f&height=120&section=footer" alt="Footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5c21,40:24272e,100:08090b&height=120&section=footer" alt="Footer" width="100%" />
 
 </div>
